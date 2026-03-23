@@ -36,9 +36,20 @@ Current versions of all skills. Agents can compare against local versions to che
 | seo-audit | 1.2.0 | 2026-03-14 |
 | signup-flow-cro | 1.2.0 | 2026-03-14 |
 | site-architecture | 1.2.0 | 2026-03-14 |
+| skill-creator | 1.0.0 | 2026-03-23 |
+| skill-validator | 1.0.0 | 2026-03-23 |
 | social-content | 1.2.0 | 2026-03-14 |
+| eval-runner | 1.0.0 | 2026-03-23 |
+| marketplace-sync | 1.0.0 | 2026-03-23 |
+| tool-lookup | 1.0.0 | 2026-03-23 |
+| version-checker | 1.0.0 | 2026-03-23 |
 
 ## Recent Changes
+
+### 2026-03-23
+- Added 6 task agent skills: `skill-validator`, `skill-creator`, `marketplace-sync`, `version-checker`, `eval-runner`, `tool-lookup`
+- Task agents automate repository workflows: validation, skill scaffolding, marketplace sync, version checking, eval testing, and tool discovery
+- Added evals for all 6 task agent skills (19 test cases total)
 
 ### 2026-03-14
 - Added `lead-magnets` skill for lead magnet strategy, format selection, and conversion optimization

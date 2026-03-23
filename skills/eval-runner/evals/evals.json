@@ -1,0 +1,32 @@
+[
+  {
+    "prompt": "Run evals on all skills and tell me which ones pass.",
+    "expected": "Reads evals.json for each skill, runs assertions, and produces a pass/fail report.",
+    "assertions": [
+      "Locates evals/evals.json files across all skills",
+      "Processes each test case prompt against the skill",
+      "Checks assertions against generated responses",
+      "Reports pass rate per skill and overall"
+    ]
+  },
+  {
+    "prompt": "Test the page-cro skill quality with its evals.",
+    "expected": "Runs the page-cro evals and reports detailed assertion results.",
+    "assertions": [
+      "Reads skills/page-cro/evals/evals.json",
+      "Processes each eval prompt using the page-cro skill",
+      "Reports pass/fail for each individual assertion",
+      "Provides improvement suggestions for any failures"
+    ]
+  },
+  {
+    "prompt": "Which skills are missing eval coverage?",
+    "expected": "Scans all skills and identifies those without evals/evals.json.",
+    "assertions": [
+      "Lists all skills in the skills/ directory",
+      "Checks for evals/evals.json in each",
+      "Reports skills missing eval files",
+      "Suggests creating evals for uncovered skills"
+    ]
+  }
+]

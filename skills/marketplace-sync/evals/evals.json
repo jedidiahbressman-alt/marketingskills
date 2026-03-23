@@ -1,0 +1,32 @@
+[
+  {
+    "prompt": "Sync the marketplace manifest with the current skills directory.",
+    "expected": "Runs the sync script and reports what changed in marketplace.json and README.md.",
+    "assertions": [
+      "Runs node .github/scripts/sync-skills.js",
+      "Reports skills added or removed",
+      "Verifies marketplace.json is valid JSON",
+      "Confirms README skills table was updated"
+    ]
+  },
+  {
+    "prompt": "The README skills table seems out of date. Can you fix it?",
+    "expected": "Compares skills directory with README table, runs sync, and verifies the fix.",
+    "assertions": [
+      "Checks skills/ directory listing against README table",
+      "Runs the sync script to update",
+      "Verifies the SKILLS:START and SKILLS:END markers exist",
+      "Reports what was added or corrected"
+    ]
+  },
+  {
+    "prompt": "I just added a new skill. Update marketplace.json to include it.",
+    "expected": "Runs sync to add the new skill to marketplace.json and README.",
+    "assertions": [
+      "Identifies the new skill in the skills/ directory",
+      "Runs the sync script",
+      "Confirms the skill appears in marketplace.json plugins[0].skills",
+      "Verifies skill count in description was updated"
+    ]
+  }
+]
