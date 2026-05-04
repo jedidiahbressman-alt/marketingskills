@@ -1,0 +1,42 @@
+[
+  {
+    "prompt": "What tool should I use to track email open rates?",
+    "expected": "Recommends email tools from the registry with integration details.",
+    "assertions": [
+      "References tools/REGISTRY.md for tool discovery",
+      "Recommends email tools like mailchimp, customer-io, or resend",
+      "Mentions available integration methods (API, CLI, MCP)",
+      "Links to the relevant tools/integrations/ guide"
+    ]
+  },
+  {
+    "prompt": "How do I connect Google Analytics to my AI agent workflow?",
+    "expected": "Provides GA4 MCP setup instructions and CLI usage.",
+    "assertions": [
+      "Identifies GA4 as the relevant tool",
+      "Notes that GA4 has MCP server support",
+      "References tools/integrations/ga4.md for setup",
+      "Shows CLI usage with tools/clis/ga4.js"
+    ]
+  },
+  {
+    "prompt": "I need to connect to HubSpot but there's no native MCP server. What are my options?",
+    "expected": "Recommends Composio as the integration layer for HubSpot.",
+    "assertions": [
+      "Identifies HubSpot as a Composio-enabled tool",
+      "References tools/integrations/composio.md",
+      "Explains that Composio provides MCP access for OAuth-heavy tools",
+      "Mentions alternative API access via tools/integrations/hubspot.md"
+    ]
+  },
+  {
+    "prompt": "Which tools have CLI scripts I can use right now?",
+    "expected": "Lists all available CLI tools from tools/clis/ with usage instructions.",
+    "assertions": [
+      "Lists tools available in tools/clis/ directory",
+      "Shows the CLI usage pattern (node tools/clis/<tool>.js)",
+      "Mentions --dry-run flag for previewing requests",
+      "Notes Node 18+ requirement"
+    ]
+  }
+]

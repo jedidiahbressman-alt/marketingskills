@@ -1,0 +1,31 @@
+[
+  {
+    "prompt": "Check if my marketing skills are up to date.",
+    "expected": "Fetches remote VERSIONS.md, compares with local, and reports any differences.",
+    "assertions": [
+      "Fetches or references the remote VERSIONS.md URL",
+      "Compares local vs remote versions",
+      "Classifies updates as major/minor/patch",
+      "Only notifies if 2+ updates or a major version bump"
+    ]
+  },
+  {
+    "prompt": "Update skills to the latest version.",
+    "expected": "Checks for uncommitted changes, pulls latest from main, and reports what updated.",
+    "assertions": [
+      "Checks git status for uncommitted changes",
+      "Runs git pull origin main",
+      "Reports which skills were updated with version numbers",
+      "Lists any new skills added"
+    ]
+  },
+  {
+    "prompt": "Are there any new skills available that I don't have yet?",
+    "expected": "Compares local skills directory with remote VERSIONS.md to find new remote skills.",
+    "assertions": [
+      "Lists skills in remote but not local",
+      "Shows version and description of new skills",
+      "Offers to update via git pull"
+    ]
+  }
+]

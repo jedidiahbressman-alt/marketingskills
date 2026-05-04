@@ -1,0 +1,34 @@
+[
+  {
+    "prompt": "Create a new skill for email warmup sequences.",
+    "expected": "Scaffolds a complete skill with proper directory structure, SKILL.md with valid frontmatter, and evals.",
+    "assertions": [
+      "Creates skills/email-warmup/ directory",
+      "Writes SKILL.md with valid YAML frontmatter",
+      "Includes trigger phrases in description",
+      "References related skills like email-sequence",
+      "Follows the second-person instructional tone"
+    ]
+  },
+  {
+    "prompt": "I want to make a skill for competitive analysis.",
+    "expected": "Gathers requirements, creates the skill following all conventions, and runs validation.",
+    "assertions": [
+      "Asks about or infers the skill category",
+      "Creates properly named directory (lowercase, hyphens)",
+      "Includes product marketing context check in the skill",
+      "Creates evals/evals.json with test cases",
+      "Runs validate-skills.sh after creation"
+    ]
+  },
+  {
+    "prompt": "Scaffold a skill for webinar promotion strategy.",
+    "expected": "Creates a complete skill with framework, output format, and tool integrations.",
+    "assertions": [
+      "Creates a structured SKILL.md under 500 lines",
+      "Includes an analysis framework with prioritized sections",
+      "Includes output format with Quick Wins and High-Impact Changes",
+      "References relevant tools from the registry"
+    ]
+  }
+]

@@ -12,7 +12,7 @@
   "plugins": [
     {
       "name": "marketing-skills",
-      "description": "33 marketing skills for technical marketers and founders: CRO, copywriting, cold email, SEO, AI SEO, paid ads, ad creative, churn prevention, pricing strategy, referral programs, revenue operations, sales enablement, site architecture, and more",
+      "description": "39 marketing skills for technical marketers and founders: CRO, copywriting, cold email, SEO, AI SEO, paid ads, ad creative, churn prevention, pricing strategy, referral programs, revenue operations, sales enablement, site architecture, and more",
       "source": "./",
       "strict": false,
       "skills": [
@@ -27,12 +27,14 @@
         "./skills/copy-editing",
         "./skills/copywriting",
         "./skills/email-sequence",
+        "./skills/eval-runner",
         "./skills/form-cro",
         "./skills/free-tool-strategy",
         "./skills/launch-strategy",
         "./skills/lead-magnets",
         "./skills/marketing-ideas",
         "./skills/marketing-psychology",
+        "./skills/marketplace-sync",
         "./skills/onboarding-cro",
         "./skills/page-cro",
         "./skills/paid-ads",
@@ -48,7 +50,11 @@
         "./skills/seo-audit",
         "./skills/signup-flow-cro",
         "./skills/site-architecture",
-        "./skills/social-content"
+        "./skills/skill-creator",
+        "./skills/skill-validator",
+        "./skills/social-content",
+        "./skills/tool-lookup",
+        "./skills/version-checker"
       ]
     }
   ]

@@ -1,0 +1,32 @@
+[
+  {
+    "prompt": "Validate all skills in this repository and tell me if there are any issues.",
+    "expected": "Runs validate-skills.sh and provides a structured report with passed, warnings, and failed skills.",
+    "assertions": [
+      "Runs or references validate-skills.sh",
+      "Reports results organized by pass/warn/fail status",
+      "Checks frontmatter fields (name, description)",
+      "Verifies name matches directory name"
+    ]
+  },
+  {
+    "prompt": "Check if the page-cro skill is valid against the Agent Skills spec.",
+    "expected": "Validates the specific skill's frontmatter, content structure, and writing style.",
+    "assertions": [
+      "Reads page-cro/SKILL.md",
+      "Validates name format and directory match",
+      "Checks description length and trigger phrases",
+      "Verifies file is under 500 lines"
+    ]
+  },
+  {
+    "prompt": "I just edited a skill and want to make sure it's still valid before I submit a PR.",
+    "expected": "Identifies changed skills and runs targeted validation with fix suggestions.",
+    "assertions": [
+      "Identifies which skills were changed",
+      "Runs validation on the changed skills",
+      "Provides specific fix suggestions for any issues found",
+      "References the PR checklist requirements"
+    ]
+  }
+]
